@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pies, Lila & Yuki</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    /* Section 1 - Dog */
+    .section-dog {
+      background: linear-gradient(#40122d, #26151f);
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .section-dog h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .section-dog img {
+      max-width: 80%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    /* Section 2 - Lila */
+    .section-lila {
+      text-align: center;
+      padding: 50px 20px;
+      color: black;
+      background: #fff;
+    }
+
+    .section-lila h2 {
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+
+    .lila-images {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      width: 80%;
+      margin: 0 auto 20px auto;
+    }
+
+    .lila-images img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .lila-text {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1em;
+      line-height: 1.5em;
+    }
+
+    /* Section 3 - Yuki */
+    .section-yuki {
+      background: linear-gradient(#663c91, #26123b);
+      padding: 50px 20px;
+      color: white;
+      text-align: center;
+    }
+
+    .section-yuki h2 {
+      font-family: 'Gothic A1', sans-serif; /* gothic style */
+      font-size: 2.5em;
+      margin-bottom: 30px;
+    }
+
+    .yuki-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      width: 90%;
+      margin: 0 auto;
+    }
+
+    .yuki-images-left,
+    .yuki-images-right {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .yuki-images-left img,
+    .yuki-images-right img {
+      width: 150px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .yuki-text-box {
+      background-color: rgba(0,0,0,0.6);
+      padding: 20px;
+      flex: 1;
+      margin: 0 20px;
+      min-width: 300px;
+      border-radius: 10px;
+      font-size: 0.95em;
+      line-height: 1.5em;
+      text-align: left;
+    }
+
+    @media (max-width: 900px) {
+      .yuki-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .yuki-images-left, .yuki-images-right {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .yuki-text-box {
+        margin: 20px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Section 1 - Dog -->
+  <section class="section-dog">
+    <h1>Pies jest jedynym stworzeniem na ziemi, które kocha cię więcej niż siebie samego. - Josh Billings</h1>
+    <img src="image1.jpg" alt="Dog image">
+  </section>
+
+  <!-- Section 2 - Lila -->
+  <section class="section-lila">
+    <h2>Lila</h2>
+    <div class="lila-images">
+      <img src="lila1.jpg" alt="Lila 1">
+      <img src="lila2.jpg" alt="Lila 2">
+      <img src="lila3.jpg" alt="Lila 3">
+      <img src="lila4.jpg" alt="Lila 4">
+    </div>
+    <div class="lila-text">
+      Oto Lila — urodziła się 26 września 2020.<br><br>
+      Jej ksywka to Lusia i gdyby tylko mogła, spałaby cały dzień.<br><br>
+      Jest rasy shih tzu z czymś pomieszane, szczeka na wszystko i wszystkich.<br><br>
+      Zjadłaby wszystko oprócz swojej karmy.<br><br>
+      Ma swojego pluszaka dynię, którym uwielbia się bawić! 🧡🎃
+    </div>
+  </section>
+
+  <!-- Section 3 - Yuki -->
+  <section class="section-yuki">
+    <h2>Yuki</h2>
+    <div class="yuki-container">
+      <div class="yuki-images-left">
+        <img src="yuki1.jpg" alt="Yuki 1">
+        <img src="yuki2.jpg" alt="Yuki 2">
+        <img src="
